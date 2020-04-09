@@ -1,7 +1,2 @@
 Welcome to the Covid-19 wiki!
-Resources: 
-#1 "Dropbox":https://www.dropbox.com/sh/axsekn46q4804jb/AABxXVFMQyIzh3D86tNgfQfJa?dl=0
-#2 "Network Analysis Course":http://tuvalu.santafe.edu/~aaronc/courses/5352/#Description
-#3 "Network Epidemiology Tutorial":https://www.youtube.com/watch?v=5NGFDnJKiKA
-#4 "Statistical and Machine Learning Workshop":https://www.youtube.com/watch?v=5bc6I9vRirY&feature=youtu.be 
-#5 "Phenomenological Mathematical Models of Epidemics":https://livestream.com/oxuni/thompson/videos/204239496
+
