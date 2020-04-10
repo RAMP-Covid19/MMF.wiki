@@ -4,6 +4,7 @@
 ## Codes and packages
 * [Network Analysis Code](http://tuvalu.santafe.edu/~aaronc/datacode.htm)
 * [Stan - statistical modeling package](https://mc-stan.org/)
+* [ODE and Stochastic Models solver package](https://epidemicsonnetworks.readthedocs.io/en/latest/)
 
 ## Tutorial videos 
 * [Network Epidemiology Tutorial](https://youtu.be/5NGFDnJKiKA)
