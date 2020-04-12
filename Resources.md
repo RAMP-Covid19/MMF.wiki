@@ -9,4 +9,4 @@
 ## Tutorial videos 
 * [Network Epidemiology Tutorial](https://youtu.be/5NGFDnJKiKA)
 * [Statistical and Machine Learning Workshop](https://youtu.be/5bc6I9vRirY) 
-* [Phenomenological Mathematical Models of Epidemics](https://livestream.com/oxuni/thompson/videos/204239496)
+* [Phenomenological Mathematical Models of Epidemics](https://youtu.be/m6Hr69JH_wA)
