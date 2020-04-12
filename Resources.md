@@ -10,3 +10,6 @@
 * [Network Epidemiology Tutorial](https://youtu.be/5NGFDnJKiKA)
 * [Statistical and Machine Learning Workshop](https://youtu.be/5bc6I9vRirY) 
 * [Phenomenological Mathematical Models of Epidemics](https://youtu.be/m6Hr69JH_wA)
+
+## Media and social media articles
+* [Infectious Disease Modelling: Beyond the Basic SIR Model](https://towardsdatascience.com/infectious-disease-modelling-beyond-the-basic-sir-model-216369c584c4) 
