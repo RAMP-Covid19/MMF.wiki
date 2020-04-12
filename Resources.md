@@ -12,4 +12,5 @@
 * [Phenomenological Mathematical Models of Epidemics](https://youtu.be/m6Hr69JH_wA)
 
 ## Media and social media articles
+* [Infectious Disease Modelling: the Basic SIR Model](https://towardsdatascience.com/infectious-disease-modelling-part-i-understanding-sir-28d60e29fdfc)
 * [Infectious Disease Modelling: Beyond the Basic SIR Model](https://towardsdatascience.com/infectious-disease-modelling-beyond-the-basic-sir-model-216369c584c4) 
