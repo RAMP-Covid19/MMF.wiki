@@ -1,9 +1,16 @@
 ## Literature review
 [Dropbox](https://www.dropbox.com/sh/axsekn46q4804jb/AABxXVFMQyIzh3D86tNgfQfJa?dl=0)
 
+## Data repository 
+* [CDC COVIDview](https://www.cdc.gov/coronavirus/2019-ncov/cases-updates/cases-in-us.html)
+* [The Covid Tracking Project](https://covidtracking.com/data)
+* [MIT Innovation Initiative](https://www.kaggle.com/allen-institute-for-ai/CORD-19-research-challenge)
+* [NY Times Data](https://github.com/nytimes/covid-19-data)
+
 ## Codes and packages
 * [Network Analysis Code](http://tuvalu.santafe.edu/~aaronc/datacode.htm)
 * [Stan - statistical modeling package](https://mc-stan.org/)
+* [Chris Murray Model](https://ihmeuw-msca.github.io/CurveFit/methods/)
 * [ODE and Stochastic Models solver package](https://epidemicsonnetworks.readthedocs.io/en/latest/)
 
 ## Tutorial videos 
