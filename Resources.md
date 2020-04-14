@@ -1,5 +1,5 @@
 ## Literature review
-[Dropbox](https://www.dropbox.com/sh/axsekn46q4804jb/AABxXVFMQyIzh3D86tNgfQfJa?dl)
+[Dropbox](https://www.dropbox.com/sh/axsekn46q4804jb/)
 
 ## Data repository 
 * [CDC COVIDview](https://www.cdc.gov/coronavirus/2019-ncov/cases-updates/cases-in-us.html)
