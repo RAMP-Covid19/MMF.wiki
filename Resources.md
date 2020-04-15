@@ -6,6 +6,7 @@
 * [The Covid Tracking Project](https://covidtracking.com/data)
 * [MIT Innovation Initiative](https://www.kaggle.com/allen-institute-for-ai/CORD-19-research-challenge)
 * [NY Times Data](https://github.com/nytimes/covid-19-data)
+* [Google Cloud - COVID-19 academic research](https://cloud.google.com/blog/topics/inside-google-cloud/how-google-cloud-is-helping-covid-19-academic-research)
 
 ## Codes and packages
 * [Network Analysis Code](http://tuvalu.santafe.edu/~aaronc/datacode.htm)
