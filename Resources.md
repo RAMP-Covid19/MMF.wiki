@@ -1,5 +1,10 @@
+## Dashboards 
+* [JHU Dashboard for US Data](https://coronavirus.jhu.edu/us-map)
+* [JHU Dashboard for World Data](https://gisanddata.maps.arcgis.com/apps/opsdashboard/index.html#/bda7594740fd40299423467b48e9ecf6)
+* [Chris Murray Model](https://covid19.healthdata.org/united-states-of-america)
+
 ## Literature review
-[Dropbox](https://www.dropbox.com/sh/axsekn46q4804jb/)
+[Dropbox](https://www.dropbox.com/sh/axsekn46q4804jb/) - The is temporarily deactivated 
 
 ## Data repository 
 * [CDC COVIDview](https://www.cdc.gov/coronavirus/2019-ncov/cases-updates/cases-in-us.html)
