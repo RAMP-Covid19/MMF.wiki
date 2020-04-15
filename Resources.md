@@ -4,7 +4,7 @@
 * [Chris Murray Model](https://covid19.healthdata.org/united-states-of-america)
 
 ## Literature review
-[Dropbox](https://www.dropbox.com/sh/axsekn46q4804jb/) - The is temporarily deactivated 
+[Dropbox](https://www.dropbox.com/sh/axsekn46q4804jb/) - The link is temporarily deactivated 
 
 ## Data repository 
 * [CDC COVIDview](https://www.cdc.gov/coronavirus/2019-ncov/cases-updates/cases-in-us.html)
