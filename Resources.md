@@ -2,6 +2,7 @@
 [Dropbox](https://www.dropbox.com/sh/axsekn46q4804jb/) - The link is temporarily deactivated 
 
 ## Data repository 
+* [Population Data](https://sedac.ciesin.columbia.edu/data/collection/gpw-v4) - email DD for login information
 * [CDC COVIDview](https://www.cdc.gov/coronavirus/2019-ncov/cases-updates/cases-in-us.html)
 * [The Covid Tracking Project](https://covidtracking.com/data)
 * [MIT Innovation Initiative](https://www.kaggle.com/allen-institute-for-ai/CORD-19-research-challenge)
