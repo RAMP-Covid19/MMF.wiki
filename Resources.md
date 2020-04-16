@@ -3,6 +3,8 @@
 
 ## Data repository 
 * [Population Data](https://sedac.ciesin.columbia.edu/data/collection/gpw-v4) - email DD for login information
+* Social Contact Data - [POLYMOD](https://zenodo.org/record/1043438) and [SOCIAL CONTACT](http://www.socialcontactdata.org/methods/)
+* [Age-and-location-specific contact matrices for 152 countries](Age-and-location-specific contact matrices for 152 countries)
 * [CDC COVIDview](https://www.cdc.gov/coronavirus/2019-ncov/cases-updates/cases-in-us.html)
 * [The Covid Tracking Project](https://covidtracking.com/data)
 * [MIT Innovation Initiative](https://www.kaggle.com/allen-institute-for-ai/CORD-19-research-challenge)
