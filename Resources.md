@@ -11,6 +11,7 @@
 * [MIT Innovation Initiative](https://www.kaggle.com/allen-institute-for-ai/CORD-19-research-challenge)
 * [NY Times Data](https://github.com/nytimes/covid-19-data)
 * [Google Cloud - COVID-19 Academic Research](https://cloud.google.com/blog/topics/inside-google-cloud/how-google-cloud-is-helping-covid-19-academic-research)
+* [USA Facts - a repository of publicly available data](https://usafacts.org/)
 
 ## Codes and packages
 * [Network Analysis Code](http://tuvalu.santafe.edu/~aaronc/datacode.htm)
