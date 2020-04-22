@@ -27,5 +27,6 @@
 ## Media and social media articles
 * [Infectious Disease Modelling: Introduction](https://towardsdatascience.com/infectious-disease-modelling-part-i-understanding-sir-28d60e29fdfc)
 * [Infectious Disease Modelling: Beyond the Basic SIR Model](https://towardsdatascience.com/infectious-disease-modelling-beyond-the-basic-sir-model-216369c584c4) 
+* [Infectious Disease Modelling: Data Driven Model](https://towardsdatascience.com/infectious-disease-modelling-fit-your-model-to-coronavirus-data-2568e672dbc7)
 * [FiveThirtyEight Blog-post: Why Modeling of Covid-19 Is So Hard?](https://fivethirtyeight.com/features/why-its-so-freaking-hard-to-make-a-good-covid-19-model/)
 * [All you need to know about the virus SARS-CoV-2](https://www.newyorker.com/science/elements/from-bats-to-human-lungs-the-evolution-of-a-coronavirus)
