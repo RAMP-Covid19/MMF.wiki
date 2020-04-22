@@ -18,6 +18,7 @@
 * [Stan - statistical modeling package](https://mc-stan.org/)
 * [Chris Murray Model](https://ihmeuw-msca.github.io/CurveFit/methods/)
 * [ODE and Stochastic Models solver package](https://epidemicsonnetworks.readthedocs.io/en/latest/)
+* [Multivariate Biological data Analysis Package](https://rdrr.io/github/scarpino/multiDimBio/man/multiDimBio-package.html)
 
 ## Tutorial videos 
 * [Network Epidemiology Tutorial](https://youtu.be/5NGFDnJKiKA)
