@@ -4,6 +4,7 @@
 ## Data repository 
 * [Population Data](https://sedac.ciesin.columbia.edu/data/collection/gpw-v4) - email DD for login information
 * [US Mobility report by Google](https://www.dropbox.com/s/gvavt10iqn05oqo/2020-03-29_US_Mobility_Report_en.pdf?dl=0)
+* [US shelter in place data](https://www.safegraph.com/dashboard/covid19-shelter-in-place?s=US&d=04-26-2020&t=counties&m=index)
 * Social Contact Data - [POLYMOD](https://zenodo.org/record/1043438) and [SOCIAL CONTACT](http://www.socialcontactdata.org/methods/)
 * [Age-and-location-specific contact matrices for 152 countries](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5609774/bin/pcbi.1005697.s002.zip)
 * [CDC COVIDview](https://www.cdc.gov/coronavirus/2019-ncov/cases-updates/cases-in-us.html)
