@@ -27,6 +27,7 @@
 * [Network Epidemiology Tutorial](https://youtu.be/5NGFDnJKiKA)
 * [Statistical and Machine Learning Workshop](https://youtu.be/5bc6I9vRirY) 
 * [Phenomenological Mathematical Models of Epidemics](https://youtu.be/m6Hr69JH_wA)
+* [Seminar archive of Isaac Newton Institute for Mathematical Sciences](https://www.newton.ac.uk/event/idd/seminars)
 
 ## Media and social media articles
 * [Infectious Disease Modelling: Introduction](https://towardsdatascience.com/infectious-disease-modelling-part-i-understanding-sir-28d60e29fdfc)
